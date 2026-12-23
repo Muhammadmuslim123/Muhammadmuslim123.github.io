@@ -1,5 +1,7 @@
 # Muhammad Muslim Cybersecurity Portfolio
 
+[View the project showcase](project-showcase/).
+
 Production implementation for `https://muslimaamir72.github.io/`.
 
 ## Local development
